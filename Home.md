@@ -1,6 +1,4 @@
-# BuscaRecursos #
-
-![icon](https://raw.githubusercontent.com/magipamies/qgis_BuscaRecursos_pluguin/master/icon/icon.png)
+# ![icon](https://raw.githubusercontent.com/magipamies/qgis_BuscaRecursos_pluguin/master/icon/icon.png) BuscaRecursos 
 
 BuscaRecursos is a QGis plugin to look for city amenities near a defined
 facility.
